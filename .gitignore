@@ -1,6 +1,10 @@
 # Comprehensive .gitignore template for AI-generated projects
 # Covers most common languages, frameworks, and tools
 
+# Unignore essential Next.js directories for this project
+!public/**
+!src/**
+
 # ===== GENERAL =====
 # OS generated files
 .DS_Store
